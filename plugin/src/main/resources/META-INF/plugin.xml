@@ -1,0 +1,11 @@
+<consulo-plugin url="https://github.com/consulo/consulo-flexbar">
+    <id>consulo.flexbar</id>
+    <name>Flexbar</name>
+    <version>SNAPSHOT</version>
+    <vendor>consulo.io</vendor>
+    <description>ENIAC Flexbar touch strip as a touch bar: the actions of the focused window (editor, dialogs, popups, menus, tool windows, debugger) through the Consulo plugin of FlexDesigner.</description>
+
+    <tags>
+        <tag>user.interface</tag>
+    </tags>
+</consulo-plugin>
